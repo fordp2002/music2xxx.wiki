@@ -1,11 +1,12 @@
-The development was done as follows:
 
-The development was done using Kubuntu.
+This project is published as open hardware and has been developed using open-source software.
+
+The development was done using Kubuntu with the PLD chips programmed using a [XGecu T48](https://xgecu.myshopify.com/collections/xgecu-t48-tl866ii-3g-programmer)
 
 ## Tools Used ##
 
-* KiCad PCB Design
-* FreeCAD Case Design
-* Editor Visual Studio Code
+* [KiCad](https://www.kicad.org/) PCB Design
+* [FreeCAD](https://www.freecad.org/) Case Design
+* [Visual Studio Code](https://code.visualstudio.com/) HDL Editor/IDE
 * [galette](https://github.com/simon-frankau/galette) PLD
-* Programmer minipro
+* [minipro](https://gitlab.com/DavidGriffith/minipro) Chip Program Software
