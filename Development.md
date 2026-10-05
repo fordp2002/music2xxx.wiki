@@ -8,5 +8,5 @@ The development was done using Kubuntu with the PLD chips programmed using a [XG
 * [KiCad](https://www.kicad.org/) PCB Design
 * [FreeCAD](https://www.freecad.org/) Case Design
 * [Visual Studio Code](https://code.visualstudio.com/) HDL Editor/IDE
-* [galette](https://github.com/simon-frankau/galette) PLD
+* [galette](https://github.com/simon-frankau/galette) PLD Assembler
 * [minipro](https://gitlab.com/DavidGriffith/minipro) Chip Program Software
